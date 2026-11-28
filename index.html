@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media Center</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Media Center</h1>
+<p>Media Center is a personal TV app. It runs on a single Raspberry Pi connected to a
+television in one household and is not offered to the public.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Shows the signed-in user's YouTube subscriptions, newest first, without Shorts or live streams.</li>
+  <li>Builds a "Recommended" feed and topic categories from the user's subscriptions, liked videos and
+      public YouTube search results.</li>
+  <li>Plays videos with the official embedded YouTube player, operated entirely from a keyboard.</li>
+</ul>
+
+<h2>How it uses Google data</h2>
+<p>The app signs in with Google using the read-only YouTube scope
+(<code>youtube.readonly</code>). It reads the user's subscriptions and liked videos through the
+YouTube Data API. It never posts, likes, comments, subscribes or changes anything on the account.
+All data stays on the device. See the <a href="privacy.html">privacy policy</a> for details.</p>
+
+<p>Media Center uses YouTube API Services. By using it you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+<footer>
+  <a href="privacy.html">Privacy policy</a> ·
+  Source of this page: <a href="https://github.com/jarvis4slm/media-center-pages">github.com/jarvis4slm/media-center-pages</a>
+</footer>
+</main>
+</body>
+</html>
